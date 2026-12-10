@@ -52,3 +52,37 @@
 2026-12-10 已读 [Honey 完整正文](https://x.com/honeyoftoday/status/2130590525052842205) 和 [Nero 完整正文](https://x.com/neropursue/status/2130677305538171032)，以及以上站点公开首页/导航。Nero 自述在建设 Inspora，其推荐含自有产品；推荐与站点宣传均不作为独立性能或质量证明。
 
 两帖视频已完整下载并通过全文件解码：Honey 10 秒、1440×900、30fps；Nero 21.233 秒、1734×1080、60fps。按全时间轴每秒抽帧查看，主要是设计聚合页的浏览与局部动效预览，没有逐项验证清单全部站点。未声称逐帧连续观看或音轨核实。站点阅读不等于组件安装、MCP 连接、付费下载或导出测试；此前 Liquid Glass/D3 的实测限制继续有效，见 [运行验收](../examples/runtime-verification-2026-12-10.md)。
+
+
+## 本地双语设计拆解库：Awesome Design for Agents
+
+[SpaceZephyr/awesome-design-for-agents](https://github.com/SpaceZephyr/awesome-design-for-agents)适合按场景检索参考、阅读设计拆解和双语术语，再形成项目设计决定。它是参考库，本轮检查的目录没有 `SKILL.md`，不作为另一个已安装 Skill；资源表只登记仓库入口，不把整个上游目录重复导入。
+
+### 先选索引，再读匹配卡片
+
+| 需要 | 上游入口 | 使用方式 |
+| --- | --- | --- |
+| 视觉、动效、产品、Web、品牌、3D、插画、印刷参考 | `data/index.json`、`catalog/*.md`、`inspirations/<category>/<id>.md` | 先搜关键词/标签/作者与类别，选一到三个匹配卡片，保留原作者和原帖 |
+| 找专项 Skill | `data/skills.json`、`catalog/skills.md` | 按任务看候选，再到原始仓库核对当前说明；已有工具箱条目直接复用 |
+| 找库、设计软件或工程工具 | `data/tools.json`、`catalog/tools.md` | 确认用途、实际版本和许可；目录推荐不等于工具已接入 |
+| 高清媒体、完整风格系统或在线 MCP | 仓库卡片链接、README 的 SpaceDesign 服务入口 | 本地 Markdown/JSON 与站点媒体、完整源码、客户端/MCP 是不同范围，使用前另行确认连接和权限 |
+
+有本地副本时，在上游目录运行：
+
+```bash
+node scripts/search.mjs "interruptible" --category motion --limit 3
+node scripts/search.mjs "onboarding" --category product --limit 3
+node scripts/search.mjs "液态玻璃" --limit 3
+```
+
+该脚本只搜索设计参考的 `data/index.json`，不搜索 Skills/Tools 两份目录；多个词是同时包含的字符串匹配，不是语义排序。无需全量下载素材或安装依赖；只读需求可直接读取 GitHub 中的索引和匹配 Markdown。
+
+### 把拆解转为可验证规范
+
+- 从卡片提取：服务的任务、层级/构图、触发与初末状态、实现候选、失败风险；结合用户真实内容与项目 tokens 重写 prompt，不把样例数字、品牌、宣传标签或设备外框照搬进产品。
+- 卡片里的时长、圆角、模糊或物理参数区分为原作者/源码确认、整理者推测、项目新选择。静态图和编辑后的录屏不能证明精确 spring 参数；文中写“推测”或没有出处的数值作为待试起点。
+- 例如可中断动画卡用于检查排序/面板在中途再次操作时能否连贯改道，与 [动效规则](motion-design.md)合并使用。饮品 App 卡中的动态岛和固定状态栏尺寸只属于样片，不替代平台 safe area 与实际设备布局。
+- 目录中已有的 Hallmark、Taste、Impeccable、Emil 等回到工具箱既有方法，不叠加互相冲突的风格约束。
+- MIT 明确覆盖整理分类、标签、拆解、索引和脚本；原作者的动画、截图和视觉作品版权另属原作者。可读取参考不等于可商用转载素材。
+
+2026-12-10 固定检查提交 `1d4e13d33a3b1123e2d510f09da2811c6c64e27b`：索引实数 778 张参考卡、50 个 Skill 条目、97 个工具条目；778 个索引文件路径全部存在。英文 `interruptible + motion`、`onboarding + product` 与中文“液态玻璃”搜索已运行并返回结果；阅读了可中断动画和 Sipwave 两张完整拆解卡。未逐卡核验全部设计结论，未测试 SpaceDesign 网站/MCP、高清媒体或完整风格源码；这些数量仅属于该提交。

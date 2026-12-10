@@ -80,3 +80,10 @@
 | Land-book · https://land-book.com/ | https://x.com/i/status/2088680657275039801 |
 | Saaspo · https://saaspo.com/ | https://x.com/i/status/2099907253889630225 |
 | Footer Design · https://footer.design/ | https://x.com/i/status/2088680657275039801 |
+
+
+## 2026-12-10 · Awesome Design for Agents
+
+用户提供 [SpaceZephyr/awesome-design-for-agents](https://github.com/SpaceZephyr/awesome-design-for-agents)，检查提交 `1d4e13d33a3b1123e2d510f09da2811c6c64e27b`。已读 README、AGENTS.md、LICENSE、完整搜索脚本、Skills/Tools 目录头部及两张完整参考卡（`519a580167ece2f3`、`3602c4a166ebcab6`）；统计三份 JSON 索引并检查全部 778 张卡的路径。分类采用方式见 [设计参考资源](references/design-resources.md#本地双语设计拆解库awesome-design-for-agents)。
+
+实跑 `interruptible --category motion --limit 2` 返回 1 个结果、`onboarding --category product --limit 2` 返回 8 个匹配并显示 2 个、“液态玻璃 --limit 2” 返回 6 个匹配并显示 2 个。脚本注释/README 的全目录搜索表述比实际实现宽，实际只读 `data/index.json`，本工具箱按实测范围说明。索引里有多个既有资源，仅新增仓库一条，不批量安装或重复导入。元数据与脚本 MIT 不覆盖原作者媒体；线上 SpaceDesign/MCP 与完整风格源码未运行验证。

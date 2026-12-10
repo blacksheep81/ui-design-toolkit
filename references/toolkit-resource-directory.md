@@ -19,3 +19,5 @@
 需要区分参考站、设计方法、组件库与专项产物时，读 [设计工具与 Skill 选型](design-tool-selection.md)。同一资源在 CSV 只保留一条，多个推荐来源在来源登记中关联。
 
 需要在整站/CTA/页脚参考、React 组件、图标、动效录屏与作品视频间选择时，读 [按交付任务选择站点](design-resources.md#按交付任务选择站点)。
+
+需要按中英文关键词本地检索设计拆解卡、术语和原作者来源时，读 [Awesome Design for Agents 的索引与使用边界](design-resources.md#本地双语设计拆解库awesome-design-for-agents)。
