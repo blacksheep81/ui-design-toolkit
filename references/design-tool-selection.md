@@ -39,6 +39,17 @@
 | [Dinggao UI](https://github.com/VaneAi888/dinggao-ui) | 免费单文件 HTML 动效参考 | 采用范围、参数与产品化检查见 [动效设计](motion-design.md)；开源许可只覆盖仓库免费部分 |
 | [d3motion.pro](https://d3motion.pro/) / d3motion-pro | 小组件演示、动作编排与按帧导出 | 已读 Yash 文章，未取得完整 Skill；网页导出已实测但在当前浏览器为空白，详见运行验收；可采用公开方法，详见 [动效设计与导出](motion-design.md) |
 
+## 4. 组件比较、纸艺与代码插画
+
+| 资源 | 用于什么任务 | 采用方法与验收 |
+| --- | --- | --- |
+| [Recordmee](https://recordmee.com/) | 按行业寻找页面视觉参考 | 记录构图、排版和采用理由，保留原作者来源；`design.recordmee.com` 当前跳回主站，不按两个产品计数，不把帖子中的 Skill/提示词数量当作已取得内容 |
+| [Kesai](https://kesai.dev/) | 跨组件库比较同一种控件 | 先写组件状态，再比较原语、体积、栈与上游许可；同任务同条件比较，选一个契合项目的库，避免混搭多个状态体系。官网提供 OAuth MCP，当前未连接；自动风格检查不能替代键盘、错误态和窄屏检查 |
+| [Papercraft](https://github.com/xikhar/papercraft) | 指定纸艺风格的场景、展示页或动效 | 用纸张厚度、切边、折叠/铰链、哑光和接触阴影形成材质；先验证一张代表帧，再实现移动端和动态降级。Three.js 或 Canvas 路径按产物选择；单测通过不代表 WebGL、交互或导出通过 |
+| [Anidoodle](https://github.com/alexgreensh/anidoodle) | 网站插画、绘制过程、吉祥物互动或视频 | 先确定媒介笔触与一张代表帧，再安排绘制顺序、状态输入和循环接缝；使用固定种子及按帧时间，并复核实际输出。同源重绘一致性须在目标环境验证，不能直接照搬跨机器像素一致的宣传 |
+
+纸艺与手绘属于按 brief 选择的视觉方向，不成为全站默认风格。视频仍按 [动效与导出](motion-design.md) 检查分辨率、时长、帧数、首尾和内容；交互插画检查键盘、触屏和减少动态效果。工具箱只吸收选择方法并索引上游，不安装整包插件，不继承上游的审批、代理分工或音乐下载要求。
+
 ## 来源与核实范围
 
 2026-12-10 已读取 [Dionis 清单正文](https://x.com/dionisselamii/status/2130576135150780597)、[Solhawk 清单正文](https://x.com/solhawkgo/status/2130634814722277556)、[Yash 完整文章](https://x.com/heyyashd/status/2130575302044827696)及 Liquid Glass 官网、安装/布局文档与上游 Skill。后续已完整下载并解码两份清单及 Yash 的三段视频，按全时间轴每秒采样复核；不等于逐帧观看或功能测试，记录见运行验收。

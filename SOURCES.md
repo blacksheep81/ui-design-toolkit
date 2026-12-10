@@ -87,3 +87,12 @@
 用户提供 [SpaceZephyr/awesome-design-for-agents](https://github.com/SpaceZephyr/awesome-design-for-agents)，检查提交 `1d4e13d33a3b1123e2d510f09da2811c6c64e27b`。已读 README、AGENTS.md、LICENSE、完整搜索脚本、Skills/Tools 目录头部及两张完整参考卡（`519a580167ece2f3`、`3602c4a166ebcab6`）；统计三份 JSON 索引并检查全部 778 张卡的路径。分类采用方式见 [设计参考资源](references/design-resources.md#本地双语设计拆解库awesome-design-for-agents)。
 
 实跑 `interruptible --category motion --limit 2` 返回 1 个结果、`onboarding --category product --limit 2` 返回 8 个匹配并显示 2 个、“液态玻璃 --limit 2” 返回 6 个匹配并显示 2 个。脚本注释/README 的全目录搜索表述比实际实现宽，实际只读 `data/index.json`，本工具箱按实测范围说明。索引里有多个既有资源，仅新增仓库一条，不批量安装或重复导入。元数据与脚本 MIT 不覆盖原作者媒体；线上 SpaceDesign/MCP 与完整风格源码未运行验证。
+
+
+## 2026-12-10 · Ethan 清单与链接纠正
+
+完整读取 [Ethan 帖子](https://x.com/ethanm876/status/2130678773750374844)正文并核对六个命名入口。新增 Recordmee、Kesai、Papercraft、Anidoodle 四条；`design.recordmee.com` HTTP 307 至 Recordmee，合并为别名。`launchpad.com` 当前跳转 HostGator，无法对应帖称的设计工作流库，保留此待核实记录，不加入推荐表。
+
+原帖 t.co 的实际目标 `github.com/xikhar/papercr` 与 `github.com/alexgreensh/an` 均为截断的 404；按作者与项目名检索后读取完整仓库 README/入口及许可，纠正为 `xikhar/papercraft`（提交 `30e9aaff8aa244e2237f3ea8921952dcd2e8cda8`，MIT）与 `alexgreensh/anidoodle`（`4c782c89199ed27ab6394b9b1a744eb61e9fc159`，Apache-2.0）。这两项未安装进用户环境。
+
+读取 Recordmee 公开首页与 Kesai 官方 `llms.txt`；后者说明跨库实时预览、组件原语/体积/许可比较及 OAuth MCP。未验证帖子“300+ Skill、40+ 研究员、600+ 提示词、10,000+ 免费组件”等数量，不据此承诺能力或授权。Papercraft 无浏览器 `node tests/unit.mjs` 实跑 17 项通过，覆盖形状、弹簧、连续性与程序音频；未测试浏览器渲染、交互、MP4 或音频主观效果。Anidoodle 仅入口与依赖阅读，未运行渲染/导出；两者的宣传样片及本帖视频未完整分析，不能计为成片验证。既有玻璃/导出测试限制保留。
