@@ -56,3 +56,27 @@
 [Vane 文章](https://x.com/vaneailab/status/2130228591401251178)全文已读，比较图已看；[Dinggao 仓库](https://github.com/VaneAi888/dinggao-ui) README、免费 Fluid Toggle 源码和许可证已检查。新增方法并入 [动效设计](references/motion-design.md)。不将作者的模型命名、目录总量或稳定性宣传当已验证事实；MIT 仅覆盖仓库免费组件。
 
 此前“组件和外部服务均未实测”的范围现由 [运行验收记录](examples/runtime-verification-2026-12-10.md)细化替代：部分交互通过，无 WebGL 控件降级和当前浏览器 D3 导出失败，账号/付费能力待验证。原帖视频已全文件解码并每秒采样覆盖完整时间轴，未作逐帧连续观看或音轨核实。历史未验证说明保留为首次收录状态，采用时读最新记录。
+
+
+## 2026-12-10 · Honey / Nero 资源分类
+
+- [Honey 十项清单](https://x.com/honeyoftoday/status/2130590525052842205)与 [Nero 九项清单](https://x.com/neropursue/status/2130677305538171032)：浏览器完整读取正文与实际链接，合计 17 个不同站点；两帖重复的 Inspora、AffectUI 合并。6 项新资源为 HorizonX、Inspora、The Internet Designs、Neat Icons、Bencho、BoardUI，其余更新已有条目。
+- 上述 17 站公开首页/导航已读。Godly 当前跳转 `https://recent.design/?ref=godly`，因此合并原 Godly 与 Recent 两行，保留名称别名；协议、www 和尾斜线统一处理。分类与实际采用方式见 [设计参考、组件与动效资源用法](references/design-resources.md)。
+- 已看两段视频的全时间轴每秒抽帧，且全文件解码通过；不等于逐帧观看、源码授权或逐站功能实测。Nero 资料标明其建设 Inspora，推荐含自身产品。官网组件数量与“生产可用”等宣传不写成效果保证；免费/Pro 范围按项目确认。此前实测失败不因本轮清单推荐而撤销。
+
+更新前已有记录的来源入口保留如下（旧帖子本轮未重新读取）：
+
+| 旧记录 | 旧推荐来源 |
+| --- | --- |
+| Godly · https://godly.website/ | https://x.com/i/status/2039651802099151006 |
+| Recent Design · https://recent.design/ | https://x.com/i/status/2090968699549470798 |
+| Landdding · http://landdding.com | https://x.com/i/status/2108823602242142273 |
+| AffectUI · https://www.affectui.com/ | https://x.com/i/status/2119732495747043631 |
+| Motion in Design · http://motionin.design | https://x.com/i/status/2108823602242142273 |
+| CTA Gallery · https://cta.gallery/ | https://x.com/i/status/2088680657275039801 |
+| Scrolltide · https://scrolltide.co/ | https://x.com/amananimates/status/2120135936722059628 |
+| Shotreel · https://shotreel.app/ | https://x.com/i/status/2108815823561220574 |
+| 60fps · https://60fps.design/ | https://x.com/i/status/2099907253889630225 |
+| Land-book · https://land-book.com/ | https://x.com/i/status/2088680657275039801 |
+| Saaspo · https://saaspo.com/ | https://x.com/i/status/2099907253889630225 |
+| Footer Design · https://footer.design/ | https://x.com/i/status/2088680657275039801 |
