@@ -44,4 +44,21 @@
 - 从“领取”到“已领取”的按钮：等待实际结果，宽度稳定；旧/新标签过渡不产生两个可聚焦按钮，失败可重试。
 - 可导出的小组件：先通过乱序采样复现，再核对成片；导出未执行时明确写“未验证”。
 
-来源：已读 [Yash 完整文章](https://x.com/heyyashd/status/2130575302044827696)、[Emil design engineering](https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md)、[Jakub better-motion](https://github.com/jakubkrehel/skills/blob/main/skills/better-motion/SKILL.md)。本文是按场景调和后的归纳；未复制商业 Skill，未验证 d3motion.pro 的导出或“零掉帧”主张。
+来源：已读 [Yash 完整文章](https://x.com/heyyashd/status/2130575302044827696)、[Emil design engineering](https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md)、[Jakub better-motion](https://github.com/jakubkrehel/skills/blob/main/skills/better-motion/SKILL.md)。本文是按场景调和后的归纳；未复制商业 Skill；后续网页导出实测在当前浏览器失败，见本文件末尾的运行验收链接，仍未验证其“零掉帧”主张。
+
+
+## 从参考到苹果风展示：Vane 方法
+
+来源：[Vane 完整文章](https://x.com/vaneailab/status/2130228591401251178)。先读参考的文档与实际演示，按视觉、动作、参数、布局四项形成规范，再制作关键帧、短预览和成片；反馈集中在几个可观察的改动。
+
+1. **把感觉变成可追溯参数。** 记录色值、尺寸、间距、时长或弹簧参数，并区分“原文/源码值”“从画面推测”“项目新选值”。截图看不出精确刚度与阻尼；先查代码，查不到就标估计。
+2. **一格一个动作。** 苹果风控件展示可采用白色 `#FFFFFF` / 浅灰 `#EFEFF4`、大量留白、一个真实控件与一个动词；删除与任务无关的技术读数、准星、网格、条纹和霓虹装饰。这是展示预设，不替代暗色品牌或信息密集产品的要求。
+3. **先算尺寸。** 总宽 = 列数 × 单格宽 + 列间隙 + 左右边距；总高同理。例如 2 列 × 3 行、单格 1080 × 720、无间隙/边距是 2160 × 2160。若同时要求 1080 × 1620，先解决矛盾，不能默默替换用户尺寸。
+4. **先看关键帧。** 检查初态、按下、最大形变、标签交叉、落地与循环接缝，再做短预览、最终编码；重点找重影、边缘脱离、数字跳宽和末态不清。只读截图不能证明运动连续。
+5. **参数属于具体实现。** 文中 press `(ω=16, ζ=0.6)`、hover X `(17, 0.42)`、Y `(12, 0.34)` 已在 Liquid Glass 指定提交的 `engine.ts` 对应常量中找到，仍不是 Apple 官方规范或所有库的默认。若转换到质量/刚度/阻尼参数，先确认 ω 的单位和求解器约定；角频率模型下 `k=mω²`、`c=2mζω`，不能把 ω 直接填入 stiffness。
+
+可给助手的任务格式：参考 URL/文件 → 采用与保留的设计决定 → 组件/触发/末态 → 参数及出处 → 画幅、网格、fps、秒数 → 关键帧与失败状态 → 预览后短反馈。需要减少动态效果、键盘或业务结果时同时写入，不让演示样式掩盖功能要求。
+
+[Dinggao UI 开源库](https://github.com/VaneAi888/dinggao-ui)可作为单文件 HTML 动效参考；当前仓库许可证只覆盖其中 12 个免费组件，网站更大目录的可预览项目不能直接视为开源。实测免费 Fluid Toggle 的指针形变可运行，但它是 Canvas 展示样例，键盘、ARIA、减少动态效果与无 WebGL 降级需在产品化时另行补齐。不要因为页面写 60fps 就免测。
+
+本轮实测与失败记录见 [运行验收](../examples/runtime-verification-2026-12-10.md)。

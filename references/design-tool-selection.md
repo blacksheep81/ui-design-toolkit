@@ -36,10 +36,11 @@
 | [AI Website Cloner](https://github.com/JCodesMore/ai-website-cloner-template) | 授权参考站的观察、可编辑重建和匹配视口对比 | 是独立项目模板与工作流，采用前核对栈和素材使用权；按路由映射→观察状态→实现→同视口比较，保留原项目与现有工作 |
 | [Google Stitch Skills](https://github.com/google-labs-code/stitch-skills) | Stitch 界面生成、变体、设计系统提取与代码工作流 | 依赖实际连接的 Stitch MCP 与认证；Figma 连接不能替代它。未连接时提供可转交的 brief，不声称已生成或导出 |
 | [Liquid Glass UI](https://liquidglass.onemorethink.dev/) | React WebGL2 折射控件 | 选择与集成见 [液态玻璃](liquid-glass.md)，不要因一处玻璃需求重做全站 |
-| [d3motion.pro](https://d3motion.pro/) / d3motion-pro | 小组件演示、动作编排与按帧导出 | 已读 Yash 文章，未取得完整 Skill、未验证服务导出；可采用公开方法，详见 [动效设计与导出](motion-design.md) |
+| [Dinggao UI](https://github.com/VaneAi888/dinggao-ui) | 免费单文件 HTML 动效参考 | 采用范围、参数与产品化检查见 [动效设计](motion-design.md)；开源许可只覆盖仓库免费部分 |
+| [d3motion.pro](https://d3motion.pro/) / d3motion-pro | 小组件演示、动作编排与按帧导出 | 已读 Yash 文章，未取得完整 Skill；网页导出已实测但在当前浏览器为空白，详见运行验收；可采用公开方法，详见 [动效设计与导出](motion-design.md) |
 
 ## 来源与核实范围
 
-2026-12-10 已读取 [Dionis 清单正文](https://x.com/dionisselamii/status/2130576135150780597)、[Solhawk 清单正文](https://x.com/solhawkgo/status/2130634814722277556)、[Yash 完整文章](https://x.com/heyyashd/status/2130575302044827696)及 Liquid Glass 官网、安装/布局文档与上游 Skill。两份清单的视频未完整观看，不能作为动画视觉分析证据。
+2026-12-10 已读取 [Dionis 清单正文](https://x.com/dionisselamii/status/2130576135150780597)、[Solhawk 清单正文](https://x.com/solhawkgo/status/2130634814722277556)、[Yash 完整文章](https://x.com/heyyashd/status/2130575302044827696)及 Liquid Glass 官网、安装/布局文档与上游 Skill。后续已完整下载并解码两份清单及 Yash 的三段视频，按全时间轴每秒采样复核；不等于逐帧观看或功能测试，记录见运行验收。
 
-已查看表中 GitHub 项目的公开 README；Hallmark、Taste、Jakub motion/UI、Emil design engineering 还查看了入口指令。ThinkUI、Uizze、Outclass、Impeccable 查看了官网。只读公开资料不等于安装、运行或实测。帖子星数、资源总数、效果排名、价格与“零掉帧”不作为验收证据；采用时核对当前版本、依赖与许可。
+已查看表中 GitHub 项目的公开 README；Hallmark、Taste、Jakub motion/UI、Emil design engineering 还查看了入口指令。ThinkUI、Uizze、Outclass、Impeccable 查看了官网。后续已完成部分运行测试，详见 [运行验收](../examples/runtime-verification-2026-12-10.md)；未覆盖项仍按未验证处理。只读公开资料不等于安装、运行或实测。帖子星数、资源总数、效果排名、价格与“零掉帧”不作为验收证据；采用时核对当前版本、依赖与许可。

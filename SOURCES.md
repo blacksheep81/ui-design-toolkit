@@ -49,3 +49,10 @@
 - [Liquid Glass UI](https://liquidglass.onemorethink.dev/)、[官方 Skill](https://github.com/bilalgursen/liquid-glass/blob/main/skills/liquid-glass/SKILL.md)、[安装](https://liquidglass.onemorethink.dev/docs/installation.md)、[布局](https://liquidglass.onemorethink.dev/docs/layout.md)、[llms.txt](https://liquidglass.onemorethink.dev/llms.txt)：已读；整合见 [液态玻璃](references/liquid-glass.md)。文档的依赖口径存在差异，实际采用以对应版本 registry/imports/lockfile 为准；组件未安装运行。
 
 资源 CSV 更新为本轮来源的四条既有记录，保留原推荐入口：[Impeccable](https://x.com/i/status/2056282257866858694)、[Taste Skill](https://x.com/i/status/2048607769776042312)、[UI UX Pro Max](https://x.com/i/status/2051274186669384173)、[Hallmark](https://x.com/i/status/2077489637996495245)。这些旧入口在本轮未重读。
+
+
+## 2026-12-10 新增 Vane 来源与运行测试
+
+[Vane 文章](https://x.com/vaneailab/status/2130228591401251178)全文已读，比较图已看；[Dinggao 仓库](https://github.com/VaneAi888/dinggao-ui) README、免费 Fluid Toggle 源码和许可证已检查。新增方法并入 [动效设计](references/motion-design.md)。不将作者的模型命名、目录总量或稳定性宣传当已验证事实；MIT 仅覆盖仓库免费组件。
+
+此前“组件和外部服务均未实测”的范围现由 [运行验收记录](examples/runtime-verification-2026-12-10.md)细化替代：部分交互通过，无 WebGL 控件降级和当前浏览器 D3 导出失败，账号/付费能力待验证。原帖视频已全文件解码并每秒采样覆盖完整时间轴，未作逐帧连续观看或音轨核实。历史未验证说明保留为首次收录状态，采用时读最新记录。

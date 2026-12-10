@@ -34,7 +34,7 @@ description: Design, implement, and review web and app UI. Use for UI 设计工�
 | --- | --- |
 | 做液态玻璃或磨砂效果 | [液态玻璃](references/liquid-glass.md) |
 | 选动画样例或滚动参考 | [动效参考用法](references/design-resources.md) |
-| 设计弹簧/手势、连续状态、小组件编排或按帧导出 | [动效设计与导出](references/motion-design.md) |
+| 设计弹簧/手势、苹果风展示、小组件编排或按帧导出 | [动效设计与导出](references/motion-design.md) |
 
 ## 实现与验收
 
@@ -49,3 +49,5 @@ description: Design, implement, and review web and app UI. Use for UI 设计工�
 任务未匹配时，从 [五步设计流程](references/toolkit-workflow.md) 中选择适用步骤。参考文件有分歧时，先满足用户明确要求、项目约束和适用的无障碍要求，再用当前组件或任务的专门规则细化通用原则。
 
 交付实现时渲染页面并验证相关交互。报告实际验证范围和仍待检查的事项。
+
+采用 Liquid Glass、Dinggao 或 D3 导出前，查看 [固定版本运行验收与已知限制](examples/runtime-verification-2026-12-10.md)。按当前环境重新验证，不把历史通过或失败推广到其他版本。

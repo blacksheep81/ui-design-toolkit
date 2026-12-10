@@ -166,7 +166,7 @@ v0,https://v0.dev/,开发与验证工具,AI 开发工具参考,X 公开帖子,ht
 Motion Prompt,https://showheyohtaki.github.io/motion-prompt/,动效与 3D,动效名称、动态示例与提示词,X 公开帖子,https://x.com/chatgptastra/status/2119732495747043631,,,
 GradientDeck UI,https://ui.gradientdeck.com/,设计规范与 Skill,按网站、行业或风格查找 DESIGN.md,X 公开帖子,https://x.com/chenfacai0/status/2120326895221018801,2026-11-11,免费（官网说明，2026-11-11）,
 ThinkUI,https://thinkui.xyz/,页面与产品参考,真实产品屏幕、流程和组件参考，可经 MCP 提供给助手；未连接实测,X 原帖及公开一手资料,https://x.com/dionisselamii/status/2130576135150780597,2026-12-10,,
-Uizze,https://uizze.com/,页面与产品参考,Web/移动屏幕与用户旅程参考，采用前核对 Agent 接入,X 原帖及公开一手资料,https://x.com/dionisselamii/status/2130576135150780597,2026-12-10,,
+Uizze,https://uizze.com/,页面与产品参考,公开 dashboard 搜索已返回结果；Agent/MCP 接入未验证,X 原帖及公开一手资料,https://x.com/dionisselamii/status/2130576135150780597,2026-12-10,,
 Outclass,https://outclass.design/,AI 设计与生成,生成和编辑 App 屏幕并导出 Figma；服务试用与订阅另行处理,X 原帖及公开一手资料,https://x.com/dionisselamii/status/2130576135150780597,2026-12-10,,
 Scroll World,https://github.com/oso95/scroll-world,动效与 3D,生成场景与视频链的滚动漫游，涉及外部生成服务与预算,X 原帖及公开一手资料,https://x.com/solhawkgo/status/2130634814722277556,2026-12-10,,
 Jakub’s Skills,https://github.com/jakubkrehel/skills,设计规范与 Skill,按排版、颜色、布局、UI 和 motion 专项精修,X 原帖及公开一手资料,https://x.com/solhawkgo/status/2130634814722277556,2026-12-10,,
@@ -176,5 +176,7 @@ Archify,https://github.com/tt-a1i/archify,设计规范与 Skill,交互架构、�
 AI Website Cloner,https://github.com/JCodesMore/ai-website-cloner-template,开发与验证工具,独立项目模板：观察、重建及同视口比较参考站,X 原帖及公开一手资料,https://x.com/solhawkgo/status/2130634814722277556,2026-12-10,,
 Google Stitch Skills,https://github.com/google-labs-code/stitch-skills,设计规范与 Skill,Stitch 生成与设计系统工作流，依赖实际连接的 Stitch MCP,X 原帖及公开一手资料,https://x.com/solhawkgo/status/2130634814722277556,2026-12-10,,
 Emil Design Engineering,https://github.com/emilkowalski/skills,设计规范与 Skill,按频率与目的选择动效，检查手势、中断与性能,X 原帖及公开一手资料,https://x.com/dionisselamii/status/2130576135150780597,2026-12-10,,
-Liquid Glass UI,https://liquidglass.onemorethink.dev/,组件与设计系统,React 19/Tailwind v4 的 WebGL2 玻璃组件与 CSS 降级,X 原帖及公开一手资料,https://liquidglass.onemorethink.dev/,2026-12-10,,
-d3motion-pro,https://d3motion.pro/,动效与 3D,已读作者文章中的物理动效与确定性导出方法；完整 Skill 和服务未验证,X 作者完整文章（服务未验证）,https://x.com/heyyashd/status/2130575302044827696,,,
+Liquid Glass UI,https://liquidglass.onemorethink.dev/,组件与设计系统,React WebGL2 玻璃组件；部分交互已通过，无 WebGL 下 Switch/Slider 可见性测试失败,X 原帖及公开一手资料,https://liquidglass.onemorethink.dev/,2026-12-10,,
+d3motion-pro,https://d3motion.pro/,动效与 3D,公开动效方法与 MP4 工具；网页免费导出两次在当前浏览器为空白，详见运行验收,作者文章及网页实际导出测试,https://x.com/heyyashd/status/2130575302044827696,2026-12-10,,
+Dinggao UI,https://github.com/VaneAi888/dinggao-ui,动效与 3D,单文件 HTML 动效参考；免费 Fluid Toggle 已运行，产品化需补键盘、ARIA 与降级,X 文章及官方仓库,https://x.com/vaneailab/status/2130228591401251178,2026-12-10,,MIT（仅仓库免费组件）
+Dinggao Workbench,https://dinggao.design/,动效与 3D,动效参考与试玩；网站 Pro 源码不属于免费仓库 MIT 范围,X 文章及官方仓库,https://x.com/vaneailab/status/2130228591401251178,,,按项目许可，Pro 另行确认
