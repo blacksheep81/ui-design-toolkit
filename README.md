@@ -24,6 +24,8 @@ npx skills add blacksheep81/ui-design-toolkit
 
 | 文件 | 用途 |
 | --- | --- |
+| references/design-tool-selection.md | 按任务选择参考工具、设计方法与专项工作流 |
+| references/motion-design.md | 交互连续性、动效编排与确定性按帧导出 |
 | SKILL.md | 技能入口、适用范围和任务路由 |
 | references/toolkit-workflow.md | 五步流程与交付评审 |
 | references/principles.md | 20 条设计原则的原创操作归纳 |

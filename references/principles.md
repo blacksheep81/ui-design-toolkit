@@ -52,3 +52,10 @@
 归纳自龙海（@longhaiqwe123）《人人都是 UI 设计师》，文章日期 2026-10-03；原 skill 记录于 2026-10-05 读取规则 01–20。
 
 [原帖及文章](https://x.com/longhaiqwe123/status/2106216781174251724?s=46)。文章依据 Adam Wathan、Steve Schoger 的《Refactoring UI》；此处是已读文章的原创操作归纳，不是全书替代品。
+
+
+## 局部精修补充
+
+底层操作正确后，再按项目 tokens 调整细节：嵌套表面等距时协调内外圆角；不对称图标按实际观感做光学对齐；滚动弹层使用 `overscroll-behavior: contain` 避免带动背后页面；纯 CSS hover 样式放在 `@media (hover: hover)` 内，触屏保留明确的按下/选中反馈。依靠阴影表达边缘时，额外检查 forced-colors 下控件边界是否仍可辨认。
+
+归纳自 [Jakub better-ui](https://github.com/jakubkrehel/skills/blob/main/skills/better-ui/SKILL.md)，保留现有组件库、密度和品牌，不将上游精确数值替换为全局强制样式。

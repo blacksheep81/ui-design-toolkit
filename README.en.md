@@ -26,6 +26,8 @@ Workflow: understand the brief → find references → define the design system 
 
 | File | Purpose |
 | --- | --- |
+| references/design-tool-selection.md | Task-based tool selection: references, design methods and specialist workflows |
+| references/motion-design.md | Interaction continuity, choreography and deterministic frame export |
 | SKILL.md | Entry point, scope, and task routing |
 | references/toolkit-workflow.md | The five-step workflow and pre-delivery review |
 | references/principles.md | 20 UI design principles, summarized as actionable rules |

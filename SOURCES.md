@@ -39,3 +39,13 @@
 ## 署名和许可边界
 
 原创归纳的许可见 [LICENSE](LICENSE)。第三方网站、作品、商标、代码、原文和素材按各自许可使用。资源表中的价格或许可字段描述对应站点，使用前以具体素材或代码的条款为准。
+
+
+## 2026-12-10 分类整合
+
+- [Dionis 六项清单](https://x.com/dionisselamii/status/2130576135150780597)：浏览器完整读取正文；[Solhawk 十项清单](https://x.com/solhawkgo/status/2130634814722277556)：完整读取正文并解析项目链接。清单视频未完整观看。重复资源在 CSV 合并，星数未采纳。
+- [设计工具与 Skill 选型](references/design-tool-selection.md)：逐项列出清单资源、采用方式和依赖。GitHub 来源公开 README 已读；Hallmark、Taste、Jakub better-motion/better-ui、Emil design-eng 额外读取入口。ThinkUI、Uizze、Outclass、Impeccable 官网已读。安装和实际效果未验证。
+- [Yash 完整文章](https://x.com/heyyashd/status/2130575302044827696)：全文已读；原创归纳见 [动效设计与导出](references/motion-design.md)。正文视频未完整观看，商业 Skill/服务未取得或运行；“零掉帧”和导出能力属于作者陈述。
+- [Liquid Glass UI](https://liquidglass.onemorethink.dev/)、[官方 Skill](https://github.com/bilalgursen/liquid-glass/blob/main/skills/liquid-glass/SKILL.md)、[安装](https://liquidglass.onemorethink.dev/docs/installation.md)、[布局](https://liquidglass.onemorethink.dev/docs/layout.md)、[llms.txt](https://liquidglass.onemorethink.dev/llms.txt)：已读；整合见 [液态玻璃](references/liquid-glass.md)。文档的依赖口径存在差异，实际采用以对应版本 registry/imports/lockfile 为准；组件未安装运行。
+
+资源 CSV 更新为本轮来源的四条既有记录，保留原推荐入口：[Impeccable](https://x.com/i/status/2056282257866858694)、[Taste Skill](https://x.com/i/status/2048607769776042312)、[UI UX Pro Max](https://x.com/i/status/2051274186669384173)、[Hallmark](https://x.com/i/status/2077489637996495245)。这些旧入口在本轮未重读。
